@@ -1,0 +1,5 @@
+.DS_Store
+.env
+# Car photos uploaded while running the app
+carsImages/*
+!carsImages/.gitkeep
