@@ -45,18 +45,3 @@ You need PHP with the `pdo_mysql` extension and a running MySQL server.
 | Manager  | `manager1`  | `password123` |
 
 All sample data is made up.
-
-## Usage notes
-
-- There are no cars at first. Log in as the manager and use **Add a Car** (at least 3 photos).
-- When registering, enter the credit card expiry as `YYYY-MM-DD`. Use made-up card details only.
-- Uploaded photos are saved in `carsImages/`, which must be writable.
-
-## Security notice
-
-This is coursework meant to run locally. **Do not deploy it on a public server.** Known weaknesses include:
-
-- Passwords and card numbers are stored as plain text.
-- The car search sort options are open to SQL injection.
-- Some manager actions, including file upload, run before the permission check.
-- User input is not consistently escaped (cross-site scripting).
